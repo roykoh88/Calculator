@@ -2,6 +2,12 @@
 fastapi>=0.109.0
 uvicorn[standard]>=0.27.0
 
-# 수학·수치 계산
+# 데이터 검증
+pydantic>=2.5.0
+
+# 수학 계산
 numpy>=1.26.0
 sympy>=1.12
+
+# HTTP 처리 (선택)
+python-multipart
